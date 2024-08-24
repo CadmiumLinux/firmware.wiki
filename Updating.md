@@ -1,0 +1,2 @@
+1. Rebase all commits on top of `master` branch of ChromiumOS upstream
+2. Check if there's a newer version of mt8183 scp firmware than `chromeos-scp-firmware-kukui-12573.437.0` in https://chromium.googlesource.com/chromiumos/overlays/board-overlays/+/refs/heads/main/baseboard-kukui/chromeos-base/chromeos-scp-firmware-kukui/
